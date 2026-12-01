@@ -1,0 +1,5 @@
+ALTER TABLE public.ref_cultivos_necesidades
+  ADD COLUMN IF NOT EXISTS tipo_ciclo VARCHAR(15) NOT NULL DEFAULT 'CORTO',
+  ADD COLUMN IF NOT EXISTS duracion_ciclo_dias INTEGER NOT NULL DEFAULT 120,
+  ADD COLUMN IF NOT EXISTS frecuencia_cosecha VARCHAR(20) NOT NULL DEFAULT 'AL_CIERRE',
+  ADD COLUMN IF NOT EXISTS etiqueta_rendimiento VARCHAR(80) NOT NULL DEFAULT 't/ha (a cosecha)';

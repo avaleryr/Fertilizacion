@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS public.ref_relacion_disponibilidad_nutrientes CASCADE;

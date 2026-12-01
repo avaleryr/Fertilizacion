@@ -7,6 +7,8 @@
 venv/
 .env
 
+backup_fertilizacion.sql
+
 # Caché de Python
 __pycache__/
 *.py[cod]
@@ -17,4 +19,3 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
-backup_fertilizacion.sql
